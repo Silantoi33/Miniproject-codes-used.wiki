@@ -27,6 +27,62 @@ To run:-
 
 `abritamr run -c [name of file]`
 
+### CARD & ResFinder
+- CARD & ResFinder are dependencies of abricate tool
+
+To install abricate-
+
+`conda create -n abricate`
+
+`conda activate abricate`
+
+`conda install -c bioconda abricate`
+
+To check abricate dependencies:- 
+
+`abricate --list`
+
+To run CARD:-
+
+`abricate --db CARD --csv [name of the fasta file] > [output.csv]`
+
+To run ResFinder:-
+
+`abricate --db resfinder --csv [name of the fasta filee] > [output.csv]`
+
+
+### Serotype using Past 1.0
+
+- To check serotype you go to Past website
+- Upload your fasta file and run to check the serotype 
+
+### Strain typing using mlst
+
+To install mlst:-
+
+`conda create -n mlst`
+
+`conda activate mlst`
+
+`conda install -c bioconda mlst`
+
+We used for loop to run mlst for our fasta files. 
+
+`for sample in $(ls | cut -d _ -f 1,2,3); do echo $sample; mlst ${sample}_genomic.fna | cut -f 1,2,3 >> mlst_output.csv; done`
+
+The output will be name of the fasta file, Species name, and Stain type.
+
+### Annotation using Prokka
+
+To install:-
+
+`conda create -n prokka -c conda-forge -c bioconda -c defaults`
+
+To run:- 
+
+`prokka --cpus 4 --prefix PA151 --kingdom Bacteria --locustag [name of fasta file]`
+ 
+
 
 `
 
