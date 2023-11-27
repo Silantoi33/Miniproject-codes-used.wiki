@@ -1,6 +1,7 @@
 # Documentation of Bioinformatics work done for this paper;
 
 # 'Genomic Analysis of Carbapenem-Resistant Pseudomonas aeruginosa Isolated From Urban Rivers Confirms Spread of Clone Sequence Type 277 Carrying Broad Resistome and Virulome Beyond the Hospital.'
+- Whole genome sequencing was performed using an Illumina MiSeq platform with 300-bp read lengths. Reads were de novo assembled using SPAdes 3.13
 - sequences were downloaded directly from Genbank using the accession number provided.
 - sequences were already assembled. They were fasta files.
 ## Whole Genome Sequencing and Genomic Analysis
