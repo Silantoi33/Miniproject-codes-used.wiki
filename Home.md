@@ -72,7 +72,7 @@ To install mlst:-
 
 We used for loop to run mlst for our fasta files. 
 
-`for sample in $(ls | cut -d _ -f 1,2,3); do echo $sample; mlst ${sample}_genomic.fna | cut -f 1,2,3 >> mlst_output.csv; done`
+`for sample in $(ls | cut -d _ -f 1,2,3); do echo $sample; mlst ${sample}_genomic.fasta | cut -f 1,2,3 >> mlst_output.csv; done`
 
 The output will be name of the fasta file, Species name, and Stain type.
 
