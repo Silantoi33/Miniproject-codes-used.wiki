@@ -107,6 +107,6 @@ The software tool will appear on the screen.
  
 
 
-`
-
-
+### pending
+- Pangenome annotation- (Roary)
+- Phylogenetic construction- (RAxML)
