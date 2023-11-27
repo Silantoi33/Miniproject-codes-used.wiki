@@ -44,7 +44,7 @@ To check abricate dependencies:-
 
 To run CARD:-
 
-`abricate --db CARD --csv [name of the fasta file] > [output.csv]`
+`abricate --db card --csv [name of the fasta file] > [output.csv]`
 
 To run ResFinder:-
 
