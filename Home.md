@@ -81,6 +81,21 @@ To install:-
 To run:- 
 
 `prokka --cpus 4 --prefix PA151 --kingdom Bacteria --locustag [name of fasta file]`
+
+
+### Artemis for visualizing sequence features 
+
+To install:-
+
+`conda create -n artemis -c conda-forge -c bioconda -c defaults`
+
+To run:-
+
+`art`
+
+The software tool will appear on the screen.
+- go file / file manager / select .gff file 
+- go again to file / open in DNA Plotter / Graph / pgc plot / draw
  
 
 
