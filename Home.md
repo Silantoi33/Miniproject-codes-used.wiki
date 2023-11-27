@@ -99,6 +99,8 @@ The software tool will appear on the screen.
 
 
 ### BRIG
+
+To install we follow this youtube tutorial to install BRIG. click [here](https://youtu.be/dWqypXMmar4?si=senrGHNkICaRABRr)
  
 
 
