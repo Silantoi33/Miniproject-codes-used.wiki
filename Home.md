@@ -96,6 +96,9 @@ To run:-
 The software tool will appear on the screen.
 - go file / file manager / select .gff file 
 - go again to file / open in DNA Plotter / Graph / pgc plot / draw
+
+
+### BRIG
  
 
 
