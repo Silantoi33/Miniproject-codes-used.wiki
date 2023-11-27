@@ -100,7 +100,8 @@ The software tool will appear on the screen.
 
 ### BRIG
 
-To install we follow this youtube tutorial to install BRIG. click [here](https://youtu.be/dWqypXMmar4?si=senrGHNkICaRABRr)
+- To install we follow this youtube tutorial to install BRIG. Click [here](https://youtu.be/dWqypXMmar4?si=senrGHNkICaRABRr)
+- After installing we still used youtube tutorial to run BRIG. Click [here](https://youtu.be/pobQgE4z-5Q?si=Tdff_a9ba__QErxH)
  
 
 
